@@ -23,7 +23,7 @@ jobs:
       - name: Check that generated files are committed
         run: git diff --exit-code
       - name: Check for known vulnerabilities
-        run: go run golang.org/x/vuln/cmd/govulncheck@v1.1.4 ./...
+        run: go run golang.org/x/vuln/cmd/govulncheck@v1.11.0 ./...
 
   image:
     runs-on: ubuntu-latest
